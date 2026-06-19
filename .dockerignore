@@ -1,0 +1,12 @@
+__pycache__
+*.py[cod]
+.env
+.git
+.github
+.pytest_cache
+.ruff_cache
+.venv
+venv
+pg_data
+*.md
+tests
